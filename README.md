@@ -90,5 +90,5 @@ Mic and Upload modes process audio in the browser; nothing is uploaded or record
 ## This repository
 
 The tour files are copied byte for byte from the tour build of the 2026-10-11 package (final
-build 2026-11-10, 278 files, 106347617 bytes). `.nojekyll` makes GitHub Pages serve every file as
+build 2026-12-03, 278 files, 106349961 bytes). `.nojekyll` makes GitHub Pages serve every file as
 it is; `.gitattributes` turns off line-ending conversion so the served bytes equal the build.
